@@ -1,0 +1,37 @@
+Naive bayes classifier used to classify sentence 
+ex:
+company queries 
+any quesry is converted into vectors by using any technique like tfidf and then will use 
+this vector and use naive bayes gives output as high, medium, low
+
+2.Classification of docs
+in cloud will have all docs - ocr(tesseract) - text - doc2vec - logistic regression Classification
+
+3.Hate Speech detection that is done in facebook 
+  linked in fake profiles detection 
+
+4.Text Similarity
+ matching resume (job descrition vs resume)
+
+5.Info Retrival 
+    tfidf and bert used for this 
+
+6.ChatBot
+
+7.Translation (encoder and decpder)
+
+8.Language Modeling ( like auto complete )
+
+9.Statistical Modeling
+
+10.nural Model
+
+11.Summarization
+
+12.Topic modelling
+
+13.Voice Assistant
+
+
+
+

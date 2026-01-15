@@ -1,0 +1,30 @@
+1.Data Acquisition
+    How to collect the Data
+        public dataset
+        web scrapping
+        Data Augmentaion
+    
+2.Text Extraction and Cleaning    
+    a.Discard Irrelevant information
+    b.Spelling Mistake
+
+3.Text Preprocessing
+    1.sentence Segmentaion or tokenisation
+    2.Word Tokenization
+    3.Stemming
+    4.Lemmatization
+
+4.Feature Engineering(convert this words into vectors)
+    tfidf
+    One hot encoding
+    Word Embedding
+
+5.Model Building
+
+6.Evaluation
+
+7.Deploy
+
+8.Monitor and Update
+
+

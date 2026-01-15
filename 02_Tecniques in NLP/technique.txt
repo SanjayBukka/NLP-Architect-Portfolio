@@ -1,0 +1,3 @@
+1.Rules And Heuristics
+2.Machine Learning
+3.Deep Learning
